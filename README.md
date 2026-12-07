@@ -43,19 +43,6 @@ B.Tech IT student from Bhopal. I build backend systems end to end: REST APIs, au
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=divyanshh22&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshh22&layout=compact&theme=tokyonight&hide_border=true)
-
-![Streak](https://streak-stats.demolab.com?user=divyanshh22&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 
 *Making ideas executable. ⚡*
